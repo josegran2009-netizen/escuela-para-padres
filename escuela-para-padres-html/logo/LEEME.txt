@@ -1,0 +1,2 @@
+Coloca aquí el logo oficial de la escuela con el nombre:
+logo-escuela.png  (fondo transparente, recomendado 200x200px o más)

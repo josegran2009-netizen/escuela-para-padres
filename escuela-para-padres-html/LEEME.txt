@@ -1,0 +1,27 @@
+EdUFamiliasUdC — versión en HTML
+================================
+
+1. IMÁGENES
+   Copia estas 4 carpetas desde  frontend\public  a esta carpeta (junto a index.html):
+     hero   dashboard   galeria   modulos
+   El logo de la UdC ya viene en la carpeta "logo".
+
+2. VERLA EN TU COMPUTADORA
+   Abre index.html con doble clic. No necesita npm ni instalar nada.
+
+3. PUBLICAR EN CLOUDFLARE PAGES
+   - Sube el contenido de esta carpeta (con las imágenes) a un repositorio de GitHub.
+   - En Cloudflare: Workers & Pages > Create > Pages > Connect to Git > elige el repositorio.
+   - Framework preset: None
+   - Build command: (déjalo vacío)
+   - Build output directory: /
+   - Save and Deploy.
+
+DÓNDE CAMBIAR COSAS
+   - Textos, secciones y preguntas de los módulos:  js/contenido.js
+   - Enlace del Google Form y porcentaje para aprobar:  js/config.js
+   - Textos de la portada:  index.html
+   - Estilos:  css/estilos.css (generado con Tailwind a partir del diseño original).
+     Si agregas clases de Tailwind que no existían, no tendrán estilo hasta regenerar ese archivo.
+
+El progreso y los datos de la constancia se guardan en el navegador de cada persona.

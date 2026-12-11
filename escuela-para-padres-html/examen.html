@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EdUFamiliasUdC</title>
+    <script>document.documentElement.classList.add("js");</script>
+    <link rel="icon" href="logo/ucol.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@800;900&family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&family=Great+Vibes&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/estilos.css" />
+  </head>
+  <body>
+    <div class="flex min-h-screen bg-bg md:flex-row">
+      <!-- ===== Menú lateral ===== -->
+      <div id="menu-fondo" class="fixed inset-0 z-40 hidden bg-black/40 md:hidden" aria-hidden="true"></div>
+
+      <aside
+        id="menu-lateral"
+        class="fixed inset-y-0 left-0 z-50 flex w-64 shrink-0 flex-col border-r border-border bg-surface px-4 py-6 transition-transform duration-200 md:-translate-x-[calc(100%-0.75rem)] md:hover:translate-x-0 -translate-x-full"
+      >
+        <div class="flex items-center justify-between px-2">
+          <div class="flex items-center gap-2.5">
+            <img src="logo/ucol.svg" alt="" class="h-9 w-9 object-contain" />
+            <div class="leading-tight">
+              <p class="font-display text-sm font-semibold text-ink">EdUFamiliasUdC</p>
+              <p class="text-[11px] text-ink-muted">Bachillerato 25</p>
+            </div>
+          </div>
+          <button id="boton-cerrar-menu" aria-label="Cerrar menú" class="flex h-8 w-8 items-center justify-center rounded-lg text-ink-muted hover:bg-black/5 md:hidden">
+            <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" d="M6 6l12 12M18 6 6 18" />
+            </svg>
+          </button>
+        </div>
+
+        <nav class="mt-8 flex flex-1 flex-col gap-1">
+          <a href="panel.html" class="flex items-center gap-3 rounded-lg border-l-2 px-3 py-2.5 text-sm font-medium transition-colors border-transparent text-ink-muted hover:bg-primary-50 hover:text-ink">
+            <svg viewBox="0 0 24 24" class="h-5 w-5" fill="currentColor"><path d="M4 5h6v6H4V5Zm10 0h6v6h-6V5ZM4 15h6v6H4v-6Zm10 0h6v6h-6v-6Z" /></svg>
+            Mis módulos
+          </a>
+          <a href="index.html" class="flex items-center gap-3 rounded-lg border-l-2 px-3 py-2.5 text-sm font-medium transition-colors border-transparent text-ink-muted hover:bg-primary-50 hover:text-ink">
+            <svg viewBox="0 0 24 24" class="h-5 w-5" fill="currentColor"><path d="M4 11.5 12 5l8 6.5V19a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1v-7.5Z" /></svg>
+            Página principal
+          </a>
+        </nav>
+
+        <a
+          href="https://www.ucol.mx/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="mt-6 block rounded-lg border border-border px-3 py-3 text-center transition-colors hover:border-accent hover:bg-primary-50"
+        >
+          <p class="text-[11px] font-medium uppercase tracking-wide text-ink-muted">Universidad de Colima</p>
+        </a>
+      </aside>
+
+      <div class="flex min-w-0 flex-1 flex-col md:pl-3">
+        <!-- ===== Barra superior (verde UdC) ===== -->
+        <div class="sticky top-0 z-30 flex items-center justify-between bg-udc px-4 py-4 shadow-sm sm:px-6 md:px-8">
+          <div class="flex items-center gap-3">
+            <button id="boton-abrir-menu" aria-label="Abrir menú" class="flex h-9 w-9 items-center justify-center rounded-lg border border-white/50 text-white md:hidden">
+              <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16" />
+              </svg>
+            </button>
+            <h1 id="titulo-pagina" class="font-display text-base font-semibold text-white sm:text-lg">Examen</h1>
+          </div>
+        </div>
+
+        <!-- ===== Contenido (lo llena el archivo js/examen.js) ===== -->
+        <main id="contenido" class="flex-1 px-4 py-6 sm:px-6 sm:py-8 md:px-8"></main>
+      </div>
+    </div>
+
+    <script src="js/contenido.js"></script>
+    <script src="js/config.js"></script>
+    <script src="js/progreso.js"></script>
+    <script src="js/comun.js"></script>
+    <script src="js/examen.js"></script>
+  </body>
+</html>
